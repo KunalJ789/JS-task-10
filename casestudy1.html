@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Case Study 1</title>
+</head>
+
+<body>
+    <script>
+        let price = 750, qty = 3, discount = 250, taxRate = 18;
+        let subtotal = price * qty;
+        let totalAfterDiscount = subtotal - discount;
+        let totalBill = totalAfterDiscount + (totalAfterDiscount * taxRate / 100);
+
+        console.log("Final Bill: ₹", totalBill.toFixed(2));
+    </script>
+</body>
+
+</html>
